@@ -1,0 +1,56 @@
+# ---------- Python Cache ----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# ---------- Virtual Environments ----------
+venv/
+env/
+.venv/
+agent_eval/
+ENV/
+
+# ---------- API Keys & Secrets ----------
+.env
+*.env
+.env.local
+
+# ---------- Vector Databases ----------
+chroma_db/
+*.db
+*.sqlite3
+
+# ---------- Trajectory Data ----------
+data/trajectories/
+*.json
+
+# ---------- Logs ----------
+logs/
+*.log
+
+# ---------- IDE & OS Files ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ---------- Jupyter Notebooks ----------
+.ipynb_checkpoints/
+*.ipynb
+
+# ---------- Temp Files ----------
+*.tmp
+*.temp
+*.cache
+
+# ---------- Model Files ----------
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.h5
